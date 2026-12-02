@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p99952-e1559416.adobeaemcloud.com/ui#/aem/sites.html/content/ue-demo-kp"
+    url: "https://author-p99952-e1559416.adobeaemcloud.com/bin/franklin.delivery/karvannanpa/ue-demo-kp/main"
     type: "markup"
     suffix: ".html"
